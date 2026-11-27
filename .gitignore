@@ -10,6 +10,10 @@ dist/
 # Guion de contacto: es material de trabajo, no forma parte de lo que se publica.
 00-auditoria/mensajes-para-enviar.md
 
+# Fotos originales del cliente: insumos, no entregables. Al repo sólo entra lo procesado.
+fotos-sofia/*
+!fotos-sofia/LEEME.md
+
 # Los PDF que publica el cliente (su carta, su catálogo) son insumos, no entregables:
 # pesan decenas de MB y son material suyo. Se citan por peso y páginas en la evidencia.
 *.pdf
