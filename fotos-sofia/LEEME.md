@@ -1,13 +1,30 @@
 # Fotos de Sofía · qué poner acá
 
-Dejá las fotos **en esta carpeta** con los nombres de la tabla. Después se corre:
+Dejá las fotos **en esta carpeta** con los nombres de la tabla. Después, **un solo comando**:
 
 ```bash
-python src/procesar-fotos.py
+bash scripts/aplicar-fotos.sh
 ```
 
-y el sitio queda con las fotos puestas, en los dos tamaños que pide, sin tocar una
-línea de HTML. Los slots sin foto siguen mostrando el marcador «Foto pendiente».
+Ese comando procesa las fotos, arma una **hoja de contacto** para revisar los recortes de un
+vistazo (`02-sitio/capturas/fotos-contacto.jpg`) y corre los 18 criterios del sitio. Los slots
+sin foto siguen mostrando el marcador «Foto pendiente».
+
+Si preferís ir paso a paso:
+
+```bash
+python src/procesar-fotos.py --contacto   # sólo procesar
+python scripts/generar-sitio.py verificar # sólo verificar
+```
+
+## Autorización
+
+**2026-11-10 · autorización verbal de Sofía Strafile**, presente en la conversación, para usar sus
+fotos y sus testimonios en el sitio. Alcanza para trabajar y para publicar el preview.
+
+Cuando puedas, formalizalo con un mensaje de ella (sirve un WhatsApp): *«Autorizo a usar mis fotos
+y los testimonios que te pase en el sitio sofiastrafile.com.ar»*. Se guarda una captura en
+`00-auditoria/remedicion-2026-11/` y el tema queda cerrado para producción.
 
 ## Qué foto va en cada lugar
 

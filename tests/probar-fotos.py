@@ -18,14 +18,25 @@ casos = {
     "caso-1.jpg": (900, 900),           # cuadrada
     "og.jpg": (600, 400),               # MÁS CHICA que 1200x630 -> debe avisar
     "nombre-raro.jpg": (500, 500),      # desconocido -> debe ignorarla
+    "asesoria.heic": (1200, 1600),      # HEIC de iPhone -> debe leerlo
 }
 for nombre, (w, h) in casos.items():
     im = Image.new("RGB", (w, h), (31, 58, 95))
     im.paste(Image.new("RGB", (w // 3, h // 3), (188, 32, 75)), (w // 3, h // 3))
-    im.save(src / nombre)
+    if nombre.endswith(".heic"):
+        try:
+            import pillow_heif
+
+            pillow_heif.register_heif_opener()
+            im.save(src / nombre, format="HEIF")
+        except Exception:
+            print("(aviso: no se pudo generar el HEIC de prueba)")
+    else:
+        im.save(src / nombre)
 
 r = subprocess.run(
-    [sys.executable, str(RAIZ / "src" / "procesar-fotos.py"), "--entrada", str(src), "--destino", str(dst)],
+    [sys.executable, str(RAIZ / "src" / "procesar-fotos.py"), "--entrada", str(src),
+     "--destino", str(dst), "--contacto"],
     capture_output=True, text=True, encoding="utf-8",
 )
 print(r.stdout)
@@ -45,6 +56,7 @@ esperado = {
     "sofia-estudio.jpg": (700, 700),
     "servicio-colorimetria.jpg": (640, 480),
     "servicio-colorimetria-640.jpg": (352, 264),
+    "servicio-asesoria.jpg": (640, 480),   # vino de un HEIC
     "caso-1.jpg": (800, 600),
     "og-sofia.jpg": (600, 315),  # no se agranda: se queda en el ancho de la fuente
 }

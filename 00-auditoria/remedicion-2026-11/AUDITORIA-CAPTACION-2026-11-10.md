@@ -156,8 +156,8 @@ También verificado en el e2e: el botón arranca deshabilitado, el CTA preselecc
 |---|---|---|---|
 | 1 | **¿Por dónde quiere recibir las consultas?** WhatsApp (ya funciona) o mail/planilla (necesita endpoint: n8n, Formspree o Resend) | Sofía | nada hoy; define el paso 2 del ciclo |
 | 2 | **Precios de los tres programas** y formas de pago | Sofía | publicar precios y cotizar sin ida y vuelta |
-| 3 | **Fotos propias** (9 imágenes; hoy hay marcadores declarados) | Sofía | entrega final |
-| 4 | **1–2 testimonios con permiso de uso** por escrito | Sofía | sección de prueba social |
+| 3 | **Fotos propias** (9 imágenes) — *autorización verbal el 2026-11-10; las fotos se reciben hoy* | Sofía | entrega final |
+| 4 | **1–2 testimonios** — *autorización verbal el 2026-11-10; faltan los textos* | Sofía | sección de prueba social |
 | 5 | **Dominio:** `sofiastrafile.com.ar` está libre; el canonical ya apunta ahí | Sofía | publicar en su dominio |
 | 6 | **Cambiar el link de la bio** del Linktree al sitio | Sofía | que los 164 mil lleguen al sitio |
 | 7 | **Mail profesional** (propuesta: `hola@sofiastrafile.com.ar`) | Sofía | respaldo del canal WhatsApp |
