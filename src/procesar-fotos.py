@@ -49,19 +49,21 @@ ENTRADA_POR_DEFECTO = RAIZ / "fotos-sofia"
 DESTINO_POR_DEFECTO = RAIZ / "02-sitio" / "assets" / "img"
 
 # slot → (ancho grande, alto grande, ancho chico, alto chico, enfoque vertical)
-#   enfoque: 0 = arriba, 0,5 = centro, 1 = abajo. El retrato va algo arriba porque
-#   en un plano medio la cara no está en el centro geométrico.
+#   enfoque: 0 = arriba, 0,5 = centro, 1 = abajo. En un retrato la cara nunca está
+#   en el centro geométrico: si se recorta al 0,5 en una foto vertical, la tarjeta
+#   sale con la cara cortada a la altura de la boca. Por eso las verticales van
+#   con enfoque bajo (toman desde arriba) y las fotos de objeto quedan al centro.
 SLOTS = {
     "hero-retrato": (800, 1000, 440, 550, 0.38),
-    "sofia-estudio": (700, 700, 385, 385, 0.42),
-    "servicio-colorimetria": (640, 480, 352, 264, 0.5),
-    "servicio-asesoria": (640, 480, 352, 264, 0.5),
+    "sofia-estudio": (700, 700, 385, 385, 0.35),
+    "servicio-colorimetria": (640, 480, 352, 264, 0.12),
+    "servicio-asesoria": (640, 480, 352, 264, 0.08),
     "servicio-guardarropa": (640, 480, 352, 264, 0.5),
     "caso-1": (800, 600, 440, 330, 0.5),
-    "caso-2": (800, 600, 440, 330, 0.5),
+    "caso-2": (800, 600, 440, 330, 0.12),
     "caso-3": (800, 600, 440, 330, 0.5),
     "caso-4": (800, 600, 440, 330, 0.5),
-    "og-sofia": (1200, 630, 0, 0, 0.45),
+    "og-sofia": (1200, 630, 0, 0, 0.4),
 }
 
 # Alias: lo que la persona pueda escribir razonablemente.
@@ -193,13 +195,22 @@ def main() -> int:
         with Image.open(fuente) as original:
             img = original.convert("RGB")
             ow, oh = img.size
-            escala = min(aw / ow, ah / oh)
-            if escala > 1:
+
+            # Tamaño nativo del recorte que llena el destino SIN agrandar.
+            # El recorte tiene que cubrir el aspecto pedido: si la fuente es
+            # apaisada, se recorta el ancho; si es vertical, el alto. Se compara
+            # contra el destino y, si no alcanza, se exporta a lo que hay.
+            if ow / oh > aw / ah:
+                nativo_w, nativo_h = int(round(oh * aw / ah)), oh
+            else:
+                nativo_w, nativo_h = ow, int(round(ow * ah / aw))
+
+            if nativo_w < aw or nativo_h < ah:
                 avisos.append(
-                    f"{slot}: la fuente es {ow}x{oh} y el destino {aw}x{ah}; "
-                    f"se exporta al tamaño de la fuente (no se agranda)"
+                    f"{slot}: la fuente da {nativo_w}x{nativo_h} útiles y el destino es "
+                    f"{aw}x{ah}; se exporta sin agrandar (factor {aw / nativo_w:.2f}x)"
                 )
-                ancho_final, alto_final = int(ow), int(round(ow * ah / aw))
+                ancho_final, alto_final = nativo_w, nativo_h
             else:
                 ancho_final, alto_final = aw, ah
 

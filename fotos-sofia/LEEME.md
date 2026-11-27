@@ -17,6 +17,33 @@ python src/procesar-fotos.py --contacto   # sólo procesar
 python scripts/generar-sitio.py verificar # sólo verificar
 ```
 
+## Estado de las fotos (27 de noviembre de 2026)
+
+| Slot | Estado |
+|---|---|
+| `hero-retrato` | ✅ puesta (provisoria) |
+| `sofia-estudio` | ✅ puesta (la mejor del lote) |
+| `servicio-colorimetria` | ✅ puesta (provisoria) |
+| `servicio-asesoria` | ✅ puesta (provisoria) |
+| `servicio-guardarropa` | ⛔ falta — tiene un botón de play en el medio |
+| `caso-1` (Guardarropa) | ⛔ falta — no hay foto de un placard |
+| `caso-2` (Trabajo) | ✅ puesta |
+| `caso-3` (Marca personal) | ✅ puesta (la cartera) |
+| `caso-4` (Actualización) | ⛔ falta |
+| `og-sofia` | ✅ puesta |
+
+**Lo que llegó eran capturas de pantalla, no fotos.** Las diez traían el icono de reels de
+Instagram arriba a la derecha, y tres además botón de play, barra de historias, flechas o
+subtítulos quemados. `scripts/limpiar-capturas.py` recorta esos restos; tres no se pudieron
+rescatar y quedaron con el marcador.
+
+**Y ninguna pasa de 601 px de ancho**, cuando el sitio pide 800. El pipeline **no las agranda**:
+avisa el factor que falta (1,16× a 2,88×). En pantalla se ven bien porque el navegador las escala,
+pero para la entrega final hacen falta los originales del celular de Sofía.
+
+**Para cerrar:** las 3 fotos que faltan (placard armado, un look de trabajo real, y algo de
+«actualización de estilo») **más los originales** de las 7 que ya están, sin captura de pantalla.
+
 ## Autorización
 
 **2026-11-10 · autorización verbal de Sofía Strafile**, presente en la conversación, para usar sus
