@@ -110,3 +110,22 @@ summary:focus-visible {
 /* Contraste: el gris 400 original (#a8adb5) no llega a 4.5:1 sobre el fondo
    claro. Los textos chicos que lo usaban pasan al 600 (#6e7278), que sí llega. */
 .texto-tenue { color: #6e7278; }
+
+/* Micro-hover en tarjetas de servicio */
+.lf-service-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  will-change: transform;
+}
+
+.lf-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(31, 58, 95, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-service-card,
+  .lf-service-card:hover {
+    transition: none;
+    transform: none;
+  }
+}
