@@ -1,254 +1,432 @@
 <!DOCTYPE html>
 <html lang="es-AR">
+
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sofía Strafile · Asesora de imagen y colorimetría | Online</title>
-<meta name="description"
-  content="Sofía Strafile, asesora de imagen y colorimetría. Análisis de color, asesoría 1:1 y armado de guardarropa para profesionales. Atención online desde Argentina." />
-<link rel="canonical" href="https://sofiastrafile.com.ar/" />
-<meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#1F3A5F" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sofía Strafile · Asesora de imagen y colorimetría | Online</title>
+  <meta name="description"
+    content="Sofía Strafile, asesora de imagen y colorimetría. Análisis de color, asesoría 1:1 y armado de guardarropa para profesionales. Atención online desde Argentina." />
+  <link rel="canonical" href="https://sofiastrafile.com.ar/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1F3A5F" />
 
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="es_AR" />
-<meta property="og:site_name" content="Sofía Strafile" />
-<meta property="og:title" content="Sofía Strafile · Asesora de imagen y colorimetría" />
-<meta property="og:description"
-  content="Análisis de color, asesoría 1:1 y armado de guardarropa para profesionales. Atención online." />
-<meta property="og:url" content="https://sofiastrafile.com.ar/" />
-<meta property="og:image" content="https://sofiastrafile.com.ar/assets/img/og-sofia.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Sofía Strafile, asesora de imagen y colorimetría" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sofía Strafile · Asesora de imagen y colorimetría" />
-<meta name="twitter:description" content="Análisis de color, asesoría 1:1 y armado de guardarropa. Atención online." />
-<meta name="twitter:image" content="https://sofiastrafile.com.ar/assets/img/og-sofia.jpg" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Sofía Strafile" />
+  <meta property="og:title" content="Sofía Strafile · Asesora de imagen y colorimetría" />
+  <meta property="og:description"
+    content="Análisis de color, asesoría 1:1 y armado de guardarropa para profesionales. Atención online." />
+  <meta property="og:url" content="https://sofiastrafile.com.ar/" />
+  <meta property="og:image" content="https://sofiastrafile.com.ar/assets/img/og-sofia.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sofía Strafile, asesora de imagen y colorimetría" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sofía Strafile · Asesora de imagen y colorimetría" />
+  <meta name="twitter:description"
+    content="Análisis de color, asesoría 1:1 y armado de guardarropa. Atención online." />
+  <meta name="twitter:image" content="https://sofiastrafile.com.ar/assets/img/og-sofia.jpg" />
 
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="assets/img/og-sofia.jpg" />
-<link rel="preload" href="assets/fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-<style>
-/* Fuentes auto-hospedadas (sin llamadas a terceros en runtime).
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/og-sofia.jpg" />
+  <link rel="preload" href="assets/fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    /* Fuentes auto-hospedadas (sin llamadas a terceros en runtime).
    Subconjuntos latin y latin-ext de Playfair Display, Inter y Material Icons.
    Licencias: Playfair Display e Inter (SIL OFL 1.1) · Material Icons (Apache 2.0). */
 
-/* playfair · latin-ext */
-@font-face {
-  font-family: 'Playfair Display';
-  font-style: italic;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('assets/fonts/playfair-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* playfair · latin-ext */
+    @font-face {
+      font-family: 'Playfair Display';
+      font-style: italic;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url('assets/fonts/playfair-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* playfair · latin */
-@font-face {
-  font-family: 'Playfair Display';
-  font-style: italic;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('assets/fonts/playfair-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* playfair · latin */
+    @font-face {
+      font-family: 'Playfair Display';
+      font-style: italic;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url('assets/fonts/playfair-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* playfair · latin-ext */
-@font-face {
-  font-family: 'Playfair Display';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('assets/fonts/playfair-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* playfair · latin-ext */
+    @font-face {
+      font-family: 'Playfair Display';
+      font-style: normal;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url('assets/fonts/playfair-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* playfair · latin */
-@font-face {
-  font-family: 'Playfair Display';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('assets/fonts/playfair-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* playfair · latin */
+    @font-face {
+      font-family: 'Playfair Display';
+      font-style: normal;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url('assets/fonts/playfair-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* inter · latin-ext */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* inter · latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* inter · latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* inter · latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* inter · latin-ext */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* inter · latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* inter · latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* inter · latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* inter · latin-ext */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* inter · latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* inter · latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* inter · latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* inter · latin-ext */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* inter · latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* inter · latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* inter · latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* inter · latin-ext */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
+    /* inter · latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
 
-/* inter · latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('assets/fonts/inter-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+    /* inter · latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
 
-/* Material Icons (Apache 2.0) — auto-hospedado */
-@font-face {
-  font-family: 'Material Icons';
-  font-style: normal;
-  font-weight: 400;
-  font-display: block;
-  src: url('assets/fonts/material-icons.woff2') format('woff2');
-}
-.material-icons {
-  font-family: 'Material Icons';
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: 'liga';
-  -webkit-font-smoothing: antialiased;
-  font-feature-settings: 'liga';
-}
-</style>
-<link rel="stylesheet" href="assets/tailwind.css" />
+    /* Material Icons (Apache 2.0) — auto-hospedado */
+    @font-face {
+      font-family: 'Material Icons';
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url('assets/fonts/material-icons.woff2') format('woff2');
+    }
 
-<!-- Ciclo de captación de consultas ────────────────────────────────────────────
+    .material-icons {
+      font-family: 'Material Icons';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: 'liga';
+    }
+  </style>
+  <link rel="stylesheet" href="assets/tailwind.css" />
+
+  <!-- Ciclo de captación de consultas ────────────────────────────────────────────
      lead-endpoint VACÍO = la consulta sale por WhatsApp con el mensaje ya armado
      (canal real de Sofía). Para recibirla por API (n8n / Formspree / Resend) se
      pega la URL acá y el formulario hace POST JSON. Ver assets/lead-capture.js. -->
-<meta name="lead-endpoint" content="" />
-<meta name="lead-whatsapp" content="5493416153151" />
-<style>
-/* Estilos propios del formulario: no dependen de clases utilitarias que el build
+  <meta name="lead-endpoint" content="" />
+  <meta name="lead-whatsapp" content="5493416153151" />
+  <style>
+    /* Estilos propios del formulario: no dependen de clases utilitarias que el build
    de Tailwind podría no estar emitiendo, así el form se ve igual tras recompilar. */
-.lf-form { display: grid; gap: .85rem; margin-top: 1.5rem; }
-.lf-row { display: grid; gap: .85rem; grid-template-columns: 1fr 1fr; }
-@media (max-width: 560px) { .lf-row { grid-template-columns: 1fr; } }
-.lf-field { display: flex; flex-direction: column; gap: .35rem; }
-.lf-label { font-size: .66rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #6e7278; }
-.lf-input, .lf-select, .lf-textarea {
-  width: 100%; font-family: inherit; font-size: .875rem; font-weight: 300;
-  color: #1F3A5F; background: #fff; border: 1px solid #e6e8eb; border-radius: 0;
-  padding: .7rem .8rem; transition: border-color .2s, box-shadow .2s; -webkit-appearance: none; appearance: none;
-}
-.lf-select { background-image: linear-gradient(45deg, transparent 50%, #1F3A5F 50%), linear-gradient(135deg, #1F3A5F 50%, transparent 50%);
-  background-position: calc(100% - 18px) 51%, calc(100% - 13px) 51%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; padding-right: 2.2rem; }
-.lf-textarea { resize: vertical; min-height: 5rem; }
-.lf-input::placeholder, .lf-textarea::placeholder { color: #a8adb5; }
-.lf-input:focus, .lf-select:focus, .lf-textarea:focus { outline: none; border-color: #BC204B; box-shadow: 0 0 0 1px #BC204B; }
-.lf-consent { display: flex; gap: .6rem; align-items: flex-start; font-size: .74rem; line-height: 1.55; color: #6e7278; font-weight: 300; cursor: pointer; }
-.lf-consent input { margin-top: .15rem; width: 1rem; height: 1rem; flex: 0 0 auto; accent-color: #BC204B; }
-.lf-consent a { color: #1F3A5F; text-decoration: underline; }
-.lf-submit { width: 100%; border: 0; cursor: pointer; padding: 1rem; font-family: inherit; font-size: .72rem;
-  font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #fff; background: #1F3A5F;
-  transition: background .2s, opacity .2s; }
-.lf-submit:hover:not(:disabled) { background: #BC204B; }
-.lf-submit:disabled { opacity: .45; cursor: not-allowed; }
-.lf-status { margin-top: .9rem; font-size: .78rem; font-weight: 300; line-height: 1.6; padding: .8rem .9rem; display: none; }
-.lf-status[data-state="ok"] { display: block; background: #eef2f7; color: #1F3A5F; border-left: 3px solid #BC204B; }
-.lf-status[data-state="error"] { display: block; background: #fbebf0; color: #791431; border-left: 3px solid #BC204B; }
-.lf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.lf-note { font-size: .72rem; font-weight: 300; line-height: 1.6; color: #8A8F96; margin-top: .75rem; }
-.lf-note a { text-decoration: underline; }
-.lf-privacy h2 { margin-bottom: 1rem; }
-.lf-privacy p + p { margin-top: 1rem; }
-.lf-service-cta { display: inline-block; margin-top: 1.25rem; font-size: .7rem; font-weight: 700; letter-spacing: .14em;
-  text-transform: uppercase; color: #1F3A5F; border-bottom: 2px solid #BC204B; padding-bottom: .25rem; }
-.lf-service-cta:hover { color: #BC204B; }
-</style>
+    .lf-form {
+      display: grid;
+      gap: .85rem;
+      margin-top: 1.5rem;
+    }
 
-<script type="application/ld+json">
+    .lf-row {
+      display: grid;
+      gap: .85rem;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 560px) {
+      .lf-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .lf-field {
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+    }
+
+    .lf-label {
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #6e7278;
+    }
+
+    .lf-input,
+    .lf-select,
+    .lf-textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: .875rem;
+      font-weight: 300;
+      color: #1F3A5F;
+      background: #fff;
+      border: 1px solid #e6e8eb;
+      border-radius: 0;
+      padding: .7rem .8rem;
+      transition: border-color .2s, box-shadow .2s;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .lf-select {
+      background-image: linear-gradient(45deg, transparent 50%, #1F3A5F 50%), linear-gradient(135deg, #1F3A5F 50%, transparent 50%);
+      background-position: calc(100% - 18px) 51%, calc(100% - 13px) 51%;
+      background-size: 5px 5px, 5px 5px;
+      background-repeat: no-repeat;
+      padding-right: 2.2rem;
+    }
+
+    .lf-textarea {
+      resize: vertical;
+      min-height: 5rem;
+    }
+
+    .lf-input::placeholder,
+    .lf-textarea::placeholder {
+      color: #a8adb5;
+    }
+
+    .lf-input:focus,
+    .lf-select:focus,
+    .lf-textarea:focus {
+      outline: none;
+      border-color: #BC204B;
+      box-shadow: 0 0 0 1px #BC204B;
+    }
+
+    .lf-consent {
+      display: flex;
+      gap: .6rem;
+      align-items: flex-start;
+      font-size: .74rem;
+      line-height: 1.55;
+      color: #6e7278;
+      font-weight: 300;
+      cursor: pointer;
+    }
+
+    .lf-consent input {
+      margin-top: .15rem;
+      width: 1rem;
+      height: 1rem;
+      flex: 0 0 auto;
+      accent-color: #BC204B;
+    }
+
+    .lf-consent a {
+      color: #1F3A5F;
+      text-decoration: underline;
+    }
+
+    .lf-submit {
+      width: 100%;
+      border: 0;
+      cursor: pointer;
+      padding: 1rem;
+      font-family: inherit;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #fff;
+      background: #1F3A5F;
+      transition: background .2s, opacity .2s;
+    }
+
+    .lf-submit:hover:not(:disabled) {
+      background: #BC204B;
+    }
+
+    .lf-submit:disabled {
+      opacity: .45;
+      cursor: not-allowed;
+    }
+
+    .lf-status {
+      margin-top: .9rem;
+      font-size: .78rem;
+      font-weight: 300;
+      line-height: 1.6;
+      padding: .8rem .9rem;
+      display: none;
+    }
+
+    .lf-status[data-state="ok"] {
+      display: block;
+      background: #eef2f7;
+      color: #1F3A5F;
+      border-left: 3px solid #BC204B;
+    }
+
+    .lf-status[data-state="error"] {
+      display: block;
+      background: #fbebf0;
+      color: #791431;
+      border-left: 3px solid #BC204B;
+    }
+
+    .lf-hp {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    .lf-note {
+      font-size: .72rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: #8A8F96;
+      margin-top: .75rem;
+    }
+
+    .lf-note a {
+      text-decoration: underline;
+    }
+
+    .lf-privacy h2 {
+      margin-bottom: 1rem;
+    }
+
+    .lf-privacy p+p {
+      margin-top: 1rem;
+    }
+
+    .lf-service-cta {
+      display: inline-block;
+      margin-top: 1.25rem;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #1F3A5F;
+      border-bottom: 2px solid #BC204B;
+      padding-bottom: .25rem;
+    }
+
+    .lf-service-cta:hover {
+      color: #BC204B;
+    }
+
+    /* Micro-hover en tarjetas de servicio */
+    .lf-service-card {
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      will-change: transform;
+    }
+
+    .lf-service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(31, 58, 95, 0.12);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .lf-service-card,
+      .lf-service-card:hover {
+        transition: none;
+        transform: none;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -295,377 +473,421 @@
 
 <body class="bg-background-light bg-paper-texture text-slate-800 transition-colors duration-300 antialiased">
 
-<a href="#sobre-mi"
-  class="sr-only focus:not-sr-only focus:absolute focus:z-[10001] focus:top-2 focus:left-2 focus:bg-white focus:px-4 focus:py-2 focus:text-primary focus:font-bold">Saltar al contenido</a>
+  <a href="#sobre-mi"
+    class="sr-only focus:not-sr-only focus:absolute focus:z-[10001] focus:top-2 focus:left-2 focus:bg-white focus:px-4 focus:py-2 focus:text-primary focus:font-bold">Saltar
+    al contenido</a>
 
-<!-- Navegación -->
-<nav class="sticky top-0 z-50 bg-background-light/90 backdrop-blur-md border-b border-slate-200"
-  aria-label="Navegación principal">
-  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-    <a href="#top" class="text-2xl font-display font-medium text-primary tracking-tight">Sofía
-      Strafile<span class="text-accent italic">.</span></a>
-    <div class="hidden md:flex items-center space-x-6 text-xs font-semibold uppercase tracking-[0.15em] text-slate-600">
-      <a class="hover:text-accent transition-colors" href="#sobre-mi">Sobre mí</a>
-      <a class="hover:text-accent transition-colors" href="#servicios">Servicios</a>
-      <a class="hover:text-accent transition-colors" href="#reserva">Contacto</a>
-      <a class="bg-primary text-white px-6 py-3 text-xs font-bold tracking-widest uppercase hover:opacity-90 transition shadow-lg shadow-primary/20"
-        href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa">Reservar lugar</a>
-    </div>
-    <div class="md:hidden flex items-center gap-4">
-      <button onclick="document.getElementById('mobile-menu').classList.toggle('open')"
-        class="text-primary p-2" aria-label="Abrir el menú" aria-expanded="false"
-        aria-controls="mobile-menu">
-        <span class="material-icons">menu</span>
-      </button>
-    </div>
-  </div>
-  <div id="mobile-menu"
-    class="md:hidden bg-background-light border-t border-slate-200 px-6 pb-6 pt-4 space-y-4">
-    <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1" href="#sobre-mi">Sobre mí</a>
-    <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1" href="#servicios">Servicios</a>
-    <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1" href="#reserva">Contacto</a>
-    <a class="block bg-primary text-white text-center py-3 text-sm font-bold uppercase tracking-widest mt-2"
-      href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa">Reservar lugar</a>
-  </div>
-</nav>
-
-<!-- 1. Hero -->
-<header id="top" class="relative overflow-hidden pt-12 pb-32 md:pt-20 md:pb-40">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-      <div class="lg:col-span-5 lg:col-start-2 z-20 space-y-8 order-2 lg:order-1 pt-8 lg:pt-0">
-        <div class="inline-flex items-center gap-2 bg-accent/10 border border-accent/30 text-accent-dark px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em]">
-          <span class="material-icons text-[13px]" aria-hidden="true">verified</span>
-          Asesora certificada · formada en España
-        </div>
-        <h1 class="text-5xl lg:text-[4.5rem] font-display font-medium leading-[1.08] text-primary">
-          Tu ropa habla<br />antes<br /><span class="italic">que vos.</span>
-        </h1>
-        <p class="text-lg text-slate-600 font-light max-w-md leading-relaxed">
-          Construimos tu sistema de imagen profesional: outfits que proyectan autoridad, compras
-          inteligentes y decisiones que ya no te cuestan cada mañana.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 pt-2">
-          <a class="btn-pulse bg-primary text-white px-8 py-4 text-sm uppercase tracking-wider font-bold hover:bg-primary/90 transition-all shadow-xl text-center"
-            href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20reservar%20una%20asesor%C3%ADa%20de%20imagen">
-            Reservar tu asesoría
-          </a>
-          <a class="border-2 border-primary/30 text-primary px-8 py-4 text-sm uppercase tracking-wider font-bold hover:bg-primary/5 transition text-center"
-            href="#servicios">Ver los servicios</a>
-        </div>
+  <!-- Navegación -->
+  <nav class="sticky top-0 z-50 bg-background-light/90 backdrop-blur-md border-b border-slate-200"
+    aria-label="Navegación principal">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#top" class="text-2xl font-display font-medium text-primary tracking-tight">Sofía
+        Strafile<span class="text-accent italic">.</span></a>
+      <div
+        class="hidden md:flex items-center space-x-6 text-xs font-semibold uppercase tracking-[0.15em] text-slate-600">
+        <a class="hover:text-accent transition-colors" href="#sobre-mi">Sobre mí</a>
+        <a class="hover:text-accent transition-colors" href="#servicios">Servicios</a>
+        <a class="hover:text-accent transition-colors" href="#reserva">Contacto</a>
+        <a class="bg-primary text-white px-6 py-3 text-xs font-bold tracking-widest uppercase hover:opacity-90 transition shadow-lg shadow-primary/20"
+          href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa">Reservar
+          lugar</a>
       </div>
+      <div class="md:hidden flex items-center gap-4">
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('open')" class="text-primary p-2"
+          aria-label="Abrir el menú" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="material-icons">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-background-light border-t border-slate-200 px-6 pb-6 pt-4 space-y-4">
+      <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1"
+        href="#sobre-mi">Sobre mí</a>
+      <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1"
+        href="#servicios">Servicios</a>
+      <a class="block text-sm font-semibold uppercase tracking-widest text-slate-700 hover:text-accent py-1"
+        href="#reserva">Contacto</a>
+      <a class="block bg-primary text-white text-center py-3 text-sm font-bold uppercase tracking-widest mt-2"
+        href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa">Reservar
+        lugar</a>
+    </div>
+  </nav>
 
-      <div class="lg:col-span-6 lg:col-start-7 order-1 lg:order-2 relative">
-        <div class="relative w-full aspect-[4/5] lg:aspect-[3/4] overflow-hidden bg-slate-200 lg:translate-x-12">
-          <img src="assets/img/hero-retrato.jpg"
-            srcset="assets/img/hero-retrato-640.jpg 440w, assets/img/hero-retrato.jpg 800w"
-            sizes="(max-width: 1024px) 90vw, 45vw" width="800" height="1000"
-            alt="Sofía Strafile sonriendo, de pie junto al agua"
-            class="w-full h-full object-cover object-top" />
-          <div class="absolute inset-0 bg-gradient-to-t from-primary/25 to-transparent pointer-events-none"></div>
-        </div>
-
-        <div class="absolute -bottom-8 left-4 lg:-left-16 bg-white p-5 shadow-2xl border border-slate-100 max-w-[19rem]">
-          <div class="flex items-center gap-3 mb-2">
-            <span class="material-icons text-accent" aria-hidden="true">groups</span>
-            <p class="text-sm font-bold text-primary">163.805 personas</p>
+  <!-- 1. Hero -->
+  <header id="top" class="relative overflow-hidden pt-12 pb-32 md:pt-20 md:pb-40">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div class="lg:col-span-5 lg:col-start-2 z-20 space-y-8 order-2 lg:order-1 pt-8 lg:pt-0">
+          <div
+            class="inline-flex items-center gap-2 bg-accent/10 border border-accent/30 text-accent-dark px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em]">
+            <span class="material-icons text-[13px]" aria-hidden="true">verified</span>
+            Asesora certificada · formada en España
           </div>
-          <p class="text-[11px] texto-tenue uppercase tracking-widest font-semibold">siguen su trabajo en Instagram</p>
-          <a class="mt-3 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-widest text-primary border-b-2 border-accent pb-0.5 hover:text-accent transition-colors"
-            href="https://www.instagram.com/sofiastrafile/" target="_blank" rel="noopener">
-            Ver el perfil <span class="material-icons text-[13px]" aria-hidden="true">open_in_new</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- 2. Servicios -->
-<section id="servicios" class="py-32 bg-background-light">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="text-center max-w-2xl mx-auto mb-20 reveal">
-      <h2 class="text-sm font-bold text-accent uppercase tracking-widest mb-4">Servicios</h2>
-      <p class="text-4xl lg:text-5xl font-display font-medium text-primary">Qué puedo hacer
-        por vos</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal">
-        <img src="assets/img/servicio-colorimetria.jpg"
-          srcset="assets/img/servicio-colorimetria-640.jpg 352w, assets/img/servicio-colorimetria.jpg 640w"
-          sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
-          alt="Dos personas en el estudio de imagen frente a un abanico de cartas de color" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
-        <div class="p-8">
-          <h3 class="text-xl font-display text-primary mb-3">Análisis de colorimetría</h3>
-          <p class="text-sm text-slate-600 font-light leading-relaxed">
-            Descubrí tu paleta de colores ideal. Analizamos tu temperatura, valor, intensidad y contraste
-            para encontrar los tonos que potencian tu presencia natural.
+          <h1 class="text-5xl lg:text-[4.5rem] font-display font-medium leading-[1.08] text-primary">
+            Tu ropa habla<br />antes<br /><span class="italic">que vos.</span>
+          </h1>
+          <p class="text-lg text-slate-600 font-light max-w-md leading-relaxed">
+            Construimos tu sistema de imagen profesional: outfits que proyectan autoridad, compras
+            inteligentes y decisiones que ya no te cuestan cada mañana.
           </p>
-          <a href="#consulta" class="lf-service-cta" data-lead-servicio="colorimetria">Consultar</a>
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a class="btn-pulse bg-primary text-white px-8 py-4 text-sm uppercase tracking-wider font-bold hover:bg-primary/90 transition-all shadow-xl text-center"
+              href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20reservar%20una%20asesor%C3%ADa%20de%20imagen">
+              Reservar tu asesoría
+            </a>
+            <a class="border-2 border-primary/30 text-primary px-8 py-4 text-sm uppercase tracking-wider font-bold hover:bg-primary/5 transition text-center"
+              href="#servicios">Ver los servicios</a>
+          </div>
         </div>
-      </div>
 
-      <div class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal reveal-delay-1">
-        <img src="assets/img/servicio-asesoria.jpg"
-          srcset="assets/img/servicio-asesoria-640.jpg 352w, assets/img/servicio-asesoria.jpg 640w"
-          sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
-          alt="Sofía Strafile de pie con un clutch, en top azul marino y pantalón estampado" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
-        <div class="p-8">
-          <h3 class="text-xl font-display text-primary mb-3">Asesoría de imagen 1:1</h3>
-          <p class="text-sm text-slate-600 font-light leading-relaxed">
-            Compras inteligentes sin tiempo perdido. Te acompaño a elegir las prendas que realmente
-            necesitás, combinables y estratégicas para tu día a día profesional.
-          </p>
-          <a href="#consulta" class="lf-service-cta" data-lead-servicio="asesoria">Consultar</a>
-        </div>
-      </div>
+        <div class="lg:col-span-6 lg:col-start-7 order-1 lg:order-2 relative">
+          <div class="relative w-full aspect-[4/5] lg:aspect-[3/4] overflow-hidden bg-slate-200 lg:translate-x-12">
+            <picture>
+              <source srcset="assets/img/hero-retrato-640.webp 440w, assets/img/hero-retrato.webp 800w"
+                type="image/webp" />
+              <img src="assets/img/hero-retrato.jpg"
+                srcset="assets/img/hero-retrato-640.jpg 440w, assets/img/hero-retrato.jpg 800w"
+                sizes="(max-width: 1024px) 90vw, 45vw" width="800" height="1000"
+                alt="Sofía Strafile sonriendo, de pie junto al agua" class="w-full h-full object-cover object-top"
+                loading="eager" fetchpriority="high" />
+            </picture>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/25 to-transparent pointer-events-none"></div>
+          </div>
 
-      <div class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal reveal-delay-2">
-        <img src="assets/img/servicio-guardarropa.jpg"
-          srcset="assets/img/servicio-guardarropa-640.jpg 352w, assets/img/servicio-guardarropa.jpg 640w"
-          sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
-          alt="Armado de guardarropa con combinaciones probadas" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
-        <div class="p-8">
-          <h3 class="text-xl font-display text-primary mb-3">Armado de guardarropa</h3>
-          <p class="text-sm text-slate-600 font-light leading-relaxed">
-            Combinaciones reales probadas en tu cuerpo. Un sistema de outfits que te saca de la duda cada
-            mañana y te devuelve la seguridad frente al espejo.
-          </p>
-          <a href="#consulta" class="lf-service-cta" data-lead-servicio="guardarropa">Consultar</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 3. Sobre Mí -->
-<section id="sobre-mi" class="py-32 bg-background-paper">
-  <div class="max-w-5xl mx-auto px-6">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
-      <div class="relative max-w-sm mx-auto md:mx-0 reveal">
-        <img src="assets/img/sofia-estudio.jpg"
-          srcset="assets/img/sofia-estudio-640.jpg 385w, assets/img/sofia-estudio.jpg 700w"
-          sizes="(max-width: 768px) 80vw, 380px" width="700" height="700" loading="lazy"
-          alt="Sofía Strafile apoyada en un perchero con muestras de tela de colores"
-          class="w-full aspect-square object-cover object-top grayscale contrast-125 filter hover:grayscale-0 transition duration-700" />
-        <div class="absolute inset-0 border border-accent translate-x-4 translate-y-4 -z-10"></div>
-      </div>
-      <div class="space-y-8 reveal reveal-delay-1">
-        <h2 class="text-sm font-bold text-accent uppercase tracking-[0.2em]">Sobre mí</h2>
-        <p class="text-3xl md:text-4xl font-display text-primary leading-tight">
-          Tu imagen es el primer mensaje que mandás antes de abrir la boca.
-        </p>
-        <p class="text-slate-600 font-light leading-relaxed">
-          Soy Sofía Strafile. Trabajo con profesionales que necesitan que su imagen comunique antes de que
-          hablen. No te visto a la moda: te construyo un método — colorimetría primero, sistema de
-          guardarropa después — que comunica exactamente quién sos, con lo que ya tenés y con las piezas
-          que realmente vale la pena sumar.
-        </p>
-        <p class="text-slate-600 font-light leading-relaxed">
-          La colorimetría no es una tendencia: es la razón por la que ciertos colores te iluminan y otros
-          te apagan. Cuando entendés cuáles son los tuyos, elegir deja de ser una duda de todos los días.
-          <br /><span class="font-semibold">Formada en asesoría de imagen y colorimetría en el Instituto de Imagen Personal (España), 2026.</span>
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 10. Reserva -->
-<section id="reserva" class="py-32 bg-background-light border-t border-slate-200">
-  <div class="max-w-4xl mx-auto px-6">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-start">
-      <div class="reveal">
-        <h2 class="text-sm font-bold text-accent uppercase tracking-[0.2em] mb-4">Agenda limitada</h2>
-        <p class="text-4xl lg:text-5xl font-display font-medium text-primary mb-6 leading-tight">
-          Reservá tu lugar este mes.
-        </p>
-        <p class="text-slate-600 font-light mb-8 leading-relaxed">
-          Trabajo con un número limitado de clientes por mes para garantizar atención personalizada.
-          Dejame tus datos en el formulario y te escribo por WhatsApp para coordinar día y horario.
-        </p>
-        <a class="flex items-center gap-4 text-sm font-light text-slate-600 hover:text-accent transition"
-          href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa"
-          target="_blank" rel="noopener">
-          <span class="material-icons text-accent text-[20px]" aria-hidden="true">chat</span> WhatsApp: +54 9 341 615-3151
-        </a>
-      </div>
-
-      <div class="reveal reveal-delay-1 bg-white p-8 border border-slate-100 shadow-lg">
-        <h3 id="consulta" class="text-xl font-display text-primary mb-2">Contame qué necesitás</h3>
-        <p class="text-sm text-slate-600 font-light leading-relaxed">
-          Completá el formulario y te escribo por WhatsApp. El mensaje sale con tus datos ya ordenados,
-          así no tenés que explicar todo de nuevo.
-        </p>
-
-        <form id="lead-form" class="lf-form" novalidate>
-          <div class="lf-row">
-            <div class="lf-field">
-              <label class="lf-label" for="lf-nombre">Nombre y apellido *</label>
-              <input class="lf-input" id="lf-nombre" name="nombre" type="text" required autocomplete="name"
-                placeholder="Ej. Marina Gómez" />
+          <div
+            class="absolute -bottom-8 left-4 lg:-left-16 bg-white p-5 shadow-2xl border border-slate-100 max-w-[19rem]">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="material-icons text-accent" aria-hidden="true">groups</span>
+              <p class="text-sm font-bold text-primary">163.805 personas</p>
             </div>
-            <div class="lf-field">
-              <label class="lf-label" for="lf-whatsapp">WhatsApp *</label>
-              <input class="lf-input" id="lf-whatsapp" name="whatsapp" type="tel" inputmode="tel" required
-                autocomplete="tel" placeholder="Ej. 341 555 1234" />
-            </div>
-          </div>
-
-          <div class="lf-field">
-            <label class="lf-label" for="lf-email">Email (opcional)</label>
-            <input class="lf-input" id="lf-email" name="email" type="email" autocomplete="email"
-              placeholder="tu@correo.com" />
-          </div>
-
-          <div class="lf-field">
-            <label class="lf-label" for="lf-interes">Qué te interesa *</label>
-            <select class="lf-select" id="lf-interes" name="interes" required>
-              <optgroup label="Servicios">
-                <option value="colorimetria">Análisis de colorimetría</option>
-                <option value="asesoria">Asesoría de imagen 1:1</option>
-                <option value="guardarropa">Armado de guardarropa</option>
-              </optgroup>
-              <option value="orientacion">Todavía no sé: quiero orientación</option>
-            </select>
-          </div>
-
-          <div class="lf-field">
-            <label class="lf-label" for="lf-mensaje">Contame un poco más</label>
-            <textarea class="lf-textarea" id="lf-mensaje" name="mensaje" rows="3"
-              placeholder="Qué te gustaría resolver, si ya hiciste colorimetría antes, para qué ocasión lo necesitás…"></textarea>
-          </div>
-
-          <!-- Honeypot: invisible para las personas, tentador para los bots -->
-          <div class="lf-hp" aria-hidden="true">
-            <label for="lf-empresa">No completar este campo</label>
-            <input id="lf-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off" />
-          </div>
-
-          <label class="lf-consent" for="lf-consent">
-            <input id="lf-consent" name="consent" type="checkbox" required />
-            <span>
-              Autorizo a Sofía Strafile a usar mis datos para responder esta consulta, conforme a la
-              Ley 25.326. <a href="#privacidad">Ver cómo los trato</a>.
-            </span>
-          </label>
-
-          <button class="lf-submit" type="submit" disabled>Quiero que me escribas</button>
-          <p class="lf-status" id="lead-status" role="status" aria-live="polite"></p>
-          <noscript>
-            <p class="lf-note">
-              El formulario necesita JavaScript. Escribime directo por
-              <a href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa"
-                target="_blank" rel="noopener">WhatsApp: +54 9 341 615-3151</a>.
+            <p class="text-[11px] texto-tenue uppercase tracking-widest font-semibold">siguen su trabajo en Instagram
             </p>
-          </noscript>
-        </form>
+            <a class="mt-3 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-widest text-primary border-b-2 border-accent pb-0.5 hover:text-accent transition-colors"
+              href="https://www.instagram.com/sofiastrafile/" target="_blank" rel="noopener">
+              Ver el perfil <span class="material-icons text-[13px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<!-- 10.b Cómo trato tus datos (obligatorio si hay formulario) -->
-<section id="privacidad" class="py-24 bg-background-paper border-t border-slate-200 lf-privacy">
-  <div class="max-w-3xl mx-auto px-6">
-    <h2 class="text-sm font-bold text-accent uppercase tracking-widest">Cómo trato tus datos</h2>
-    <div class="text-sm text-slate-600 font-light leading-relaxed">
-      <p>
-        <strong class="font-semibold text-primary">Quién los recibe.</strong>
-        Sofía Strafile, asesora de imagen y colorimetría, atención online desde Argentina.
-      </p>
-      <p>
-        <strong class="font-semibold text-primary">Qué datos.</strong>
-        Nombre, WhatsApp, email si lo dejás, el servicio o programa que te interesa y lo que me escribas
-        en el formulario.
-      </p>
-      <p>
-        <strong class="font-semibold text-primary">Para qué.</strong>
-        Sólo para responder tu consulta y coordinar la sesión. No se usan para otra cosa, no se arman
-        listas de correo y no se comparten ni se venden a terceros.
-      </p>
-      <p>
-        <strong class="font-semibold text-primary">Por dónde viajan.</strong>
-        El formulario abre WhatsApp con tu consulta ya escrita: el mensaje queda en esa conversación, con
-        las mismas condiciones de privacidad de WhatsApp. Este sitio no usa cookies ni analítica de terceros.
-      </p>
-      <p>
-        <strong class="font-semibold text-primary">Tus derechos.</strong>
-        Podés pedir acceso, corrección o eliminación de tus datos escribiendo al
-        <a class="underline hover:text-accent transition-colors" href="https://wa.me/5493416153151?text=Hola%20Sofia!%20Quiero%20consultar%20por%20mis%20datos"
-          target="_blank" rel="noopener">WhatsApp +54 9 341 615-3151</a>.
-        Ley 25.326 de Protección de los Datos Personales; autoridad de aplicación: AAIP.
+  <!-- 2. Servicios -->
+  <section id="servicios" class="py-32 bg-background-light">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+        <h2 class="text-sm font-bold text-accent uppercase tracking-widest mb-4">Servicios</h2>
+        <p class="text-4xl lg:text-5xl font-display font-medium text-primary">Qué puedo hacer
+          por vos</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div
+          class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal lf-service-card">
+          <picture>
+            <source srcset="assets/img/servicio-colorimetria-640.webp 352w, assets/img/servicio-colorimetria.webp 640w"
+              type="image/webp" />
+            <img src="assets/img/servicio-colorimetria.jpg"
+              srcset="assets/img/servicio-colorimetria-640.jpg 352w, assets/img/servicio-colorimetria.jpg 640w"
+              sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
+              alt="Dos personas en el estudio de imagen frente a un abanico de cartas de color"
+              class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
+          </picture>
+          <div class="p-8">
+            <h3 class="text-xl font-display text-primary mb-3">Análisis de colorimetría</h3>
+            <p class="text-sm text-slate-600 font-light leading-relaxed">
+              Descubrí tu paleta de colores ideal. Analizamos tu temperatura, valor, intensidad y contraste
+              para encontrar los tonos que potencian tu presencia natural.
+            </p>
+            <a href="#consulta" class="lf-service-cta" data-lead-servicio="colorimetria">Consultar</a>
+          </div>
+        </div>
+
+        <div
+          class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal reveal-delay-1 lf-service-card">
+          <picture>
+            <source srcset="assets/img/servicio-asesoria-640.webp 352w, assets/img/servicio-asesoria.webp 640w"
+              type="image/webp" />
+            <img src="assets/img/servicio-asesoria.jpg"
+              srcset="assets/img/servicio-asesoria-640.jpg 352w, assets/img/servicio-asesoria.jpg 640w"
+              sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
+              alt="Sofía Strafile de pie con un clutch, en top azul marino y pantalón estampado"
+              class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
+          </picture>
+          <div class="p-8">
+            <h3 class="text-xl font-display text-primary mb-3">Asesoría de imagen 1:1</h3>
+            <p class="text-sm text-slate-600 font-light leading-relaxed">
+              Compras inteligentes sin tiempo perdido. Te acompaño a elegir las prendas que realmente
+              necesitás, combinables y estratégicas para tu día a día profesional.
+            </p>
+            <a href="#consulta" class="lf-service-cta" data-lead-servicio="asesoria">Consultar</a>
+          </div>
+        </div>
+
+        <div
+          class="group bg-white border border-slate-100 shadow-sm hover:shadow-lg transition-shadow overflow-hidden reveal reveal-delay-2 lf-service-card">
+          <picture>
+            <source srcset="assets/img/servicio-guardarropa-640.webp 352w, assets/img/servicio-guardarropa.webp 640w"
+              type="image/webp" />
+            <img src="assets/img/servicio-guardarropa.jpg"
+              srcset="assets/img/servicio-guardarropa-640.jpg 352w, assets/img/servicio-guardarropa.jpg 640w"
+              sizes="(max-width: 768px) 90vw, 33vw" width="640" height="480" loading="lazy"
+              alt="Armado de guardarropa con combinaciones probadas"
+              class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
+          </picture>
+          <div class="p-8">
+            <h3 class="text-xl font-display text-primary mb-3">Armado de guardarropa</h3>
+            <p class="text-sm text-slate-600 font-light leading-relaxed">
+              Combinaciones reales probadas en tu cuerpo. Un sistema de outfits que te saca de la duda cada
+              mañana y te devuelve la seguridad frente al espejo.
+            </p>
+            <a href="#consulta" class="lf-service-cta" data-lead-servicio="guardarropa">Consultar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Sobre Mí -->
+  <section id="sobre-mi" class="py-32 bg-background-paper">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+        <div class="relative max-w-sm mx-auto md:mx-0 reveal">
+          <picture>
+            <source srcset="assets/img/sofia-estudio-640.webp 385w, assets/img/sofia-estudio.webp 700w"
+              type="image/webp" />
+            <img src="assets/img/sofia-estudio.jpg"
+              srcset="assets/img/sofia-estudio-640.jpg 385w, assets/img/sofia-estudio.jpg 700w"
+              sizes="(max-width: 768px) 80vw, 380px" width="700" height="700" loading="lazy"
+              alt="Sofía Strafile apoyada en un perchero con muestras de tela de colores"
+              class="w-full aspect-square object-cover object-top grayscale contrast-125 filter hover:grayscale-0 transition duration-700" />
+          </picture>
+          <div class="absolute inset-0 border border-accent translate-x-4 translate-y-4 -z-10"></div>
+        </div>
+        <div class="space-y-8 reveal reveal-delay-1">
+          <h2 class="text-sm font-bold text-accent uppercase tracking-[0.2em]">Sobre mí</h2>
+          <p class="text-3xl md:text-4xl font-display text-primary leading-tight">
+            Tu imagen es el primer mensaje que mandás antes de abrir la boca.
+          </p>
+          <p class="text-slate-600 font-light leading-relaxed">
+            Soy Sofía Strafile. Trabajo con profesionales que necesitan que su imagen comunique antes de que
+            hablen. No te visto a la moda: te construyo un método — colorimetría primero, sistema de
+            guardarropa después — que comunica exactamente quién sos, con lo que ya tenés y con las piezas
+            que realmente vale la pena sumar.
+          </p>
+          <p class="text-slate-600 font-light leading-relaxed">
+            La colorimetría no es una tendencia: es la razón por la que ciertos colores te iluminan y otros
+            te apagan. Cuando entendés cuáles son los tuyos, elegir deja de ser una duda de todos los días.
+            <br /><span class="font-semibold">Formada en asesoría de imagen y colorimetría en el Instituto de Imagen
+              Personal (España), 2026.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 10. Reserva -->
+  <section id="reserva" class="py-32 bg-background-light border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-start">
+        <div class="reveal">
+          <h2 class="text-sm font-bold text-accent uppercase tracking-[0.2em] mb-4">Agenda limitada</h2>
+          <p class="text-4xl lg:text-5xl font-display font-medium text-primary mb-6 leading-tight">
+            Reservá tu lugar este mes.
+          </p>
+          <p class="text-slate-600 font-light mb-8 leading-relaxed">
+            Trabajo con un número limitado de clientes por mes para garantizar atención personalizada.
+            Dejame tus datos en el formulario y te escribo por WhatsApp para coordinar día y horario.
+          </p>
+          <a class="flex items-center gap-4 text-sm font-light text-slate-600 hover:text-accent transition"
+            href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa"
+            target="_blank" rel="noopener">
+            <span class="material-icons text-accent text-[20px]" aria-hidden="true">chat</span> WhatsApp: +54 9 341
+            615-3151
+          </a>
+        </div>
+
+        <div class="reveal reveal-delay-1 bg-white p-8 border border-slate-100 shadow-lg">
+          <h3 id="consulta" class="text-xl font-display text-primary mb-2">Contame qué necesitás</h3>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">
+            Completá el formulario y te escribo por WhatsApp. El mensaje sale con tus datos ya ordenados,
+            así no tenés que explicar todo de nuevo.
+          </p>
+
+          <form id="lead-form" class="lf-form" novalidate>
+            <div class="lf-row">
+              <div class="lf-field">
+                <label class="lf-label" for="lf-nombre">Nombre y apellido *</label>
+                <input class="lf-input" id="lf-nombre" name="nombre" type="text" required autocomplete="name"
+                  placeholder="Ej. Marina Gómez" />
+              </div>
+              <div class="lf-field">
+                <label class="lf-label" for="lf-whatsapp">WhatsApp *</label>
+                <input class="lf-input" id="lf-whatsapp" name="whatsapp" type="tel" inputmode="tel" required
+                  autocomplete="tel" placeholder="Ej. 341 555 1234" />
+              </div>
+            </div>
+
+            <div class="lf-field">
+              <label class="lf-label" for="lf-email">Email (opcional)</label>
+              <input class="lf-input" id="lf-email" name="email" type="email" autocomplete="email"
+                placeholder="tu@correo.com" />
+            </div>
+
+            <div class="lf-field">
+              <label class="lf-label" for="lf-interes">Qué te interesa *</label>
+              <select class="lf-select" id="lf-interes" name="interes" required>
+                <optgroup label="Servicios">
+                  <option value="colorimetria">Análisis de colorimetría</option>
+                  <option value="asesoria">Asesoría de imagen 1:1</option>
+                  <option value="guardarropa">Armado de guardarropa</option>
+                </optgroup>
+                <option value="orientacion">Todavía no sé: quiero orientación</option>
+              </select>
+            </div>
+
+            <div class="lf-field">
+              <label class="lf-label" for="lf-mensaje">Contame un poco más</label>
+              <textarea class="lf-textarea" id="lf-mensaje" name="mensaje" rows="3"
+                placeholder="Qué te gustaría resolver, si ya hiciste colorimetría antes, para qué ocasión lo necesitás…"></textarea>
+            </div>
+
+            <!-- Honeypot: invisible para las personas, tentador para los bots -->
+            <div class="lf-hp" aria-hidden="true">
+              <label for="lf-empresa">No completar este campo</label>
+              <input id="lf-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <label class="lf-consent" for="lf-consent">
+              <input id="lf-consent" name="consent" type="checkbox" required />
+              <span>
+                Autorizo a Sofía Strafile a usar mis datos para responder esta consulta, conforme a la
+                Ley 25.326. <a href="#privacidad">Ver cómo los trato</a>.
+              </span>
+            </label>
+
+            <button class="lf-submit" type="submit" disabled>Quiero que me escribas</button>
+            <p class="lf-status" id="lead-status" role="status" aria-live="polite"></p>
+            <noscript>
+              <p class="lf-note">
+                El formulario necesita JavaScript. Escribime directo por
+                <a href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Quiero%20coordinar%20una%20asesor%C3%ADa"
+                  target="_blank" rel="noopener">WhatsApp: +54 9 341 615-3151</a>.
+              </p>
+            </noscript>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10.b Cómo trato tus datos (obligatorio si hay formulario) -->
+  <section id="privacidad" class="py-24 bg-background-paper border-t border-slate-200 lf-privacy">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-sm font-bold text-accent uppercase tracking-widest">Cómo trato tus datos</h2>
+      <div class="text-sm text-slate-600 font-light leading-relaxed">
+        <p>
+          <strong class="font-semibold text-primary">Quién los recibe.</strong>
+          Sofía Strafile, asesora de imagen y colorimetría, atención online desde Argentina.
+        </p>
+        <p>
+          <strong class="font-semibold text-primary">Qué datos.</strong>
+          Nombre, WhatsApp, email si lo dejás, el servicio o programa que te interesa y lo que me escribas
+          en el formulario.
+        </p>
+        <p>
+          <strong class="font-semibold text-primary">Para qué.</strong>
+          Sólo para responder tu consulta y coordinar la sesión. No se usan para otra cosa, no se arman
+          listas de correo y no se comparten ni se venden a terceros.
+        </p>
+        <p>
+          <strong class="font-semibold text-primary">Por dónde viajan.</strong>
+          El formulario abre WhatsApp con tu consulta ya escrita: el mensaje queda en esa conversación, con
+          las mismas condiciones de privacidad de WhatsApp. Este sitio no usa cookies ni analítica de terceros.
+        </p>
+        <p>
+          <strong class="font-semibold text-primary">Tus derechos.</strong>
+          Podés pedir acceso, corrección o eliminación de tus datos escribiendo al
+          <a class="underline hover:text-accent transition-colors"
+            href="https://wa.me/5493416153151?text=Hola%20Sofia!%20Quiero%20consultar%20por%20mis%20datos"
+            target="_blank" rel="noopener">WhatsApp +54 9 341 615-3151</a>.
+          Ley 25.326 de Protección de los Datos Personales; autoridad de aplicación: AAIP.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Footer -->
+  <footer class="bg-primary pt-20 pb-10 text-white/70 text-xs font-light tracking-wide">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+      <div class="md:col-span-5 space-y-6">
+        <span class="text-3xl font-display font-medium text-white tracking-tight">Sofía Strafile<span
+            class="text-accent italic">.</span></span>
+        <p class="max-w-sm leading-relaxed mt-4">
+          Asesoría de imagen y colorimetría para profesionales. Tu imagen es una herramienta de trabajo:
+          se diseña, se prueba y se sostiene.
+        </p>
+      </div>
+      <div class="md:col-span-4 lg:col-span-2">
+        <h2 class="text-white mb-6 uppercase tracking-[0.2em] font-medium text-[10px]">Seguime</h2>
+        <ul class="space-y-3">
+          <li><a class="hover:text-white transition-colors" href="https://www.instagram.com/sofiastrafile/"
+              target="_blank" rel="noopener">Instagram</a></li>
+          <li><a class="hover:text-white transition-colors" href="https://www.tiktok.com/@sofiastrafile" target="_blank"
+              rel="noopener">TikTok</a></li>
+          <li><a class="hover:text-white transition-colors" href="https://wa.me/5493416153151" target="_blank"
+              rel="noopener">WhatsApp</a></li>
+          <li><a class="hover:text-white transition-colors" href="tel:+5493416153151">+54 9 341 615-3151</a></li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-7xl mx-auto px-6 pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>© 2026 Sofía Strafile · Atención online desde Argentina.</p>
+      <p class="text-white/40">Sitio sin cookies ni rastreadores de terceros ·
+        <a class="underline hover:text-accent transition-colors" href="#privacidad">Cómo trato tus datos</a>
       </p>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- 11. Footer -->
-<footer class="bg-primary pt-20 pb-10 text-white/70 text-xs font-light tracking-wide">
-  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
-    <div class="md:col-span-5 space-y-6">
-      <span class="text-3xl font-display font-medium text-white tracking-tight">Sofía Strafile<span class="text-accent italic">.</span></span>
-      <p class="max-w-sm leading-relaxed mt-4">
-        Asesoría de imagen y colorimetría para profesionales. Tu imagen es una herramienta de trabajo:
-        se diseña, se prueba y se sostiene.
-      </p>
-    </div>
-    <div class="md:col-span-4 lg:col-span-2">
-      <h2 class="text-white mb-6 uppercase tracking-[0.2em] font-medium text-[10px]">Seguime</h2>
-      <ul class="space-y-3">
-        <li><a class="hover:text-white transition-colors" href="https://www.instagram.com/sofiastrafile/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a class="hover:text-white transition-colors" href="https://www.tiktok.com/@sofiastrafile" target="_blank" rel="noopener">TikTok</a></li>
-        <li><a class="hover:text-white transition-colors" href="https://wa.me/5493416153151" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a class="hover:text-white transition-colors" href="tel:+5493416153151">+54 9 341 615-3151</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="max-w-7xl mx-auto px-6 pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-    <p>© 2026 Sofía Strafile · Atención online desde Argentina.</p>
-    <p class="text-white/40">Sitio sin cookies ni rastreadores de terceros ·
-      <a class="underline hover:text-accent transition-colors" href="#privacidad">Cómo trato tus datos</a>
-    </p>
-  </div>
-</footer>
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Me%20interesa%20tu%20asesor%C3%ADa%20de%20imagen"
+    class="whatsapp-float shadow-2xl" target="_blank" rel="noopener" title="Escribime por WhatsApp"
+    aria-label="Escribime por WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+  </a>
 
-<!-- Botón flotante de WhatsApp -->
-<a href="https://wa.me/5493416153151?text=Hola%20Sofia!%20(web)%20Me%20interesa%20tu%20asesor%C3%ADa%20de%20imagen"
-  class="whatsapp-float shadow-2xl" target="_blank" rel="noopener" title="Escribime por WhatsApp"
-  aria-label="Escribime por WhatsApp">
-  <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
-  </svg>
-</a>
-
-<!-- Ciclo de captación de consultas: arma el mensaje y abre WhatsApp (o hace POST
+  <!-- Ciclo de captación de consultas: arma el mensaje y abre WhatsApp (o hace POST
      al endpoint declarado en el <meta name="lead-endpoint">). -->
-<script src="assets/lead-capture.js" defer></script>
+  <script src="assets/lead-capture.js" defer></script>
 
-<script>
-  // Aparición al hacer scroll
-  const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
+  <script>
+    // Aparición al hacer scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    // Cerrar el menú mobile al elegir una sección
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.remove('open');
       });
-    }, { threshold: 0.12 });
-    revealEls.forEach(el => observer.observe(el));
-  } else {
-    revealEls.forEach(el => el.classList.add('visible'));
-  }
-
-  // Cerrar el menú mobile al elegir una sección
-  document.querySelectorAll('#mobile-menu a').forEach(link => {
-    link.addEventListener('click', () => {
-      document.getElementById('mobile-menu').classList.remove('open');
     });
-  });
-</script>
+  </script>
 
 </body>
+
 </html>
